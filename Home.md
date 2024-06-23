@@ -118,5 +118,3 @@ If you encounter any issues or have questions, please open an issue in the repos
 Happy learning and contributing!
 
 ---
-
-Feel free to customize and expand this wiki to suit the needs of your audience. If you need more specific content or have any questions, let me know!
